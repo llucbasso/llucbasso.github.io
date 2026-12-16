@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lluc Bassó Llach · Portfolio</title>
+<meta name="description" content="Lluc Bassó Llach · DAM, Girona · Odoo, Android, SQL">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#f8f8f3;color:#171c29;font:17px/1.55 Arial,sans-serif;--blue:#263ffe;--line:#cdd0d5}
+main,nav{width:min(1120px,90%);margin:auto}nav,.row,footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+nav{height:88px;border-bottom:1px solid var(--line);font-size:15px}
+a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--blue)}
+.logo{font:bold 25px monospace;letter-spacing:-2px;margin-right:auto}.logo b,h1 span,small{color:var(--blue)}
+button,.btn{font:inherit;border:1px solid;border-radius:30px;background:transparent;cursor:pointer;padding:7px 14px;color:inherit}
+.btn{padding:13px 22px;background:var(--blue);color:white;border:none}.btn:hover,button:hover{background:#171c29;color:white}
+header,article,.cv{display:grid;grid-template-columns:55% 45%;align-items:center}
+header{padding:76px 0 84px}small{font: bold 13px/1.5 monospace;letter-spacing:1px;text-transform:uppercase}
+.status:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#1b9768;margin-right:10px}
+h1,h2,h3{line-height:.98;letter-spacing:-.065em;margin:24px 0}
+h1{font-size:clamp(62px,7.7vw,100px)}h1 span{display:block}
+h2{font-size:clamp(38px,5vw,62px);margin:0 0 36px}h3{font-size:34px;letter-spacing:-.04em;margin:10px 0}
+p{color:#485062;max-width:51ch;margin:16px 0 25px}header p{font-size:20px;max-width:44ch}
+svg{width:100%;display:block}section{border-top:1px solid var(--line);padding:56px 0}
+article,.cv{grid-template-columns:36% 64%;align-items:start;border-top:1px solid var(--line);padding:30px 0}
+article p,.cv p{margin:0 0 14px}summary{cursor:pointer;color:var(--blue);font-weight:bold;font-size:15px}details p{padding-top:12px}
+.tags{font:14px/2 monospace;margin:14px 0;color:#51586b}
+footer{padding:45px 0;border-top:1px solid var(--line);font-size:15px}footer a:last-child{margin-left:auto}
+#contact{color:white;background:var(--blue);padding:42px;border-radius:22px}#contact a{color:white;text-decoration:underline;text-underline-offset:6px;overflow-wrap:anywhere;font-size:clamp(18px,3vw,34px)}
+@media(max-width:760px){header,article,.cv{grid-template-columns:1fr;gap:18px}nav{gap:12px;font-size:14px;height:70px}header{padding:48px 0 25px}svg{max-width:330px;margin:auto}header p{font-size:18px}.row,footer{gap:15px;font-size:15px}#contact{padding:26px 18px}section{padding:38px 0}nav a[href="#cv"]{display:none}h1{font-size:clamp(50px,13vw,78px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+figure{margin:0;position:relative;isolation:isolate}figure:before{content:"";position:absolute;inset:10% 3% 18%;border-radius:50%;background:radial-gradient(ellipse,#d1d1cf,transparent 71%);z-index:-1}
+canvas{display:block;width:min(100%,390px);margin:auto;cursor:grab;touch-action:pan-y}canvas:active{cursor:grabbing}
+figcaption{display:flex;align-items:center;justify-content:center;gap:12px;font:13px monospace}#turn{width:37px;height:37px;padding:0}
+figure:after{content:"";position:absolute;bottom:calc(37px + 4%);height:6%;width:48%;left:26%;background:radial-gradient(ellipse,#1115,transparent 66%);z-index:-1}
+body{--blue:#191919}header{padding:32px 0 46px}#contact a{color:white}
+@media(max-width:760px){canvas{max-width:276px}}
+</style>
+<body id="top">
+<nav><a class="logo" href="#top">LB<b>.</b></a><a href="#work" data-ca="Projectes">Proyectos</a><a href="#cv" data-ca="Experiència">Experiencia</a><a href="#contact" data-ca="Contacte">Contacto</a><button id="lang" aria-label="Català">CA</button></nav>
+<main>
+<header><div>
+<small class="status" data-ca="Busco pràctiques de DAM · Girona">Busco prácticas de DAM · Girona</small>
+<h1>Lluc Bassó<span>Llach.</span></h1>
+<p data-ca="Estudio segon de Desenvolupament d’Aplicacions Multiplataforma a Anglès. M’interessa crear aplicacions Android i treballar amb bases de dades.">Estudio segundo de Desarrollo de Aplicaciones Multiplataforma en Anglès. Me interesa crear aplicaciones Android y trabajar con bases de datos.</p>
+<div class="row"><a class="btn" href="#work" data-ca="Veure projectes ↓">Ver proyectos ↓</a><a href="https://github.com/llucbasso">GitHub ↗</a><a href="https://www.linkedin.com/in/lluc-basso/">LinkedIn ↗</a></div>
+</div>
+<figure><canvas width="540" height="720" tabindex="0" aria-label="Lluc Bassó 3D"></canvas><figcaption><button id="turn"></button><span data-ca="Arrossega per girar · 360°">Arrastra para girar · 360°</span></figcaption></figure></header>
+<section id="work"><h2 data-ca="Projectes">Proyectos</h2>
+<article><div><small data-ca="Projecte final de DAM · Individual">Proyecto final de DAM · Individual</small><h3>AquaGest</h3><div class="tags">C# · .NET</div></div><div><p data-ca="Després de treballar a la recepció de les instal·lacions esportives d’Anglès, estic dissenyant una aplicació perquè els usuaris puguin reservar espais, consultar les reserves i fer compres des del mòbil.">Tras trabajar en la recepción de las instalaciones deportivas de Anglès, estoy diseñando una aplicación para que los usuarios puedan reservar espacios, consultar sus reservas y hacer compras desde el móvil.</p><details><summary data-ca="Funcions previstes i decisions tècniques">Funciones previstas y decisiones técnicas</summary><p data-ca="Desenvoluparé l’aplicació en C# amb .NET. Tinc previst incorporar un mapa en temps real i la verificació de distància. Encara estic valorant si utilitzar MongoDB o una base de dades relacional amb SQL.">Desarrollaré la aplicación en C# con .NET. Tengo previsto incorporar un mapa en tiempo real y la verificación de distancia. Todavía estoy valorando si usar MongoDB o una base de datos relacional con SQL.</p></details></div></article><article><div><small data-ca="Hackató · 12 h · 3 persones">Hackathon · 12 h · 3 personas</small><h3>TidyCLI</h3><div class="tags">C# · CLI</div></div><div><p data-ca="Amb dos companys vaig crear una eina de terminal per revisar, ordenar i eliminar fitxers de la carpeta seleccionada. Vaig programar tota la interfície de consola i vaig implementar la lògica del menú amb una instrucció switch.">Con dos compañeros creé una herramienta de terminal para revisar, ordenar y eliminar archivos de la carpeta seleccionada. Programé toda la interfaz de consola e implementé la lógica del menú con una sentencia switch.</p><div lang="ca" style="background:#101011;color:white;padding:20px;border-radius:12px;font:16px monospace;margin-bottom:16px"><strong style="color:#ec68e9;font:italic bold 30px monospace">TidyCLI</strong><br><br>Introdueix la ruta: ▌</div><a style="color:var(--blue)" href="https://github.com/akaa7z/TidyCLI">GitHub ↗</a></div></article>
+<article><div><small data-ca="Girotrònica · Acabat">Girotrònica · Terminado</small><h3>AstroXuixos</h3><div class="tags">Unity · C# · Pixel art</div></div><div><p data-ca="Vaig participar en la Girotrònica amb un equip de sis persones. En el nostre videojoc espacial, un traficant de xuixos s’estavella a la catedral de Girona. La radiació còsmica converteix el dolç local en una mercaderia d’efectes imprevisibles.">Participé en Girotrònica con un equipo de seis personas. En nuestro videojuego espacial, un traficante de xuixos se estrella en la catedral de Girona. La radiación cósmica convierte el dulce local en una mercancía de efectos imprevisibles.</p><a style="color:var(--blue)" href="https://github.com/apuigdam/AstroXuixos">GitHub ↗</a></div></article>
+<article><div><small data-ca="En curs · Scrum Master i desenvolupador">En curso · Scrum Master y desarrollador</small><h3>Kanban</h3><div class="tags">C# · WPF · .NET Framework 4.8 · MVVM</div></div><div><p data-ca="Treballo en equip en una aplicació d’escriptori per gestionar tasques en un tauler visual. Amb el patró MVVM separem la interfície de la lògica de presentació. El pas següent serà connectar l’aplicació a una base de dades al servidor mitjançant una API REST.">Trabajo en equipo en una aplicación de escritorio para gestionar tareas en un tablero visual. Con el patrón MVVM separamos la interfaz de la lógica de presentación. El siguiente paso será conectar la aplicación a una base de datos en el servidor mediante una API REST.</p><a style="color:var(--blue)" href="https://github.com/lbasso23/Projecte-Kanban">GitHub ↗</a></div></article>
+<article><div><small data-ca="Desplegament">Despliegue</small><h3>Odoo 17</h3><div class="tags">Docker Compose · PostgreSQL</div></div><div><p data-ca="Vaig desplegar Odoo i PostgreSQL en dos contenidors. Vaig comprovar que les dades es conservaven en recrear-los i vaig connectar una carpeta local per desenvolupar mòduls.">Desplegué Odoo y PostgreSQL en dos contenedores. Comprobé que los datos se conservaban al recrearlos y conecté una carpeta local para desarrollar módulos.</p></div></article></section>
+<section id="cv"><h2 data-ca="Experiència i formació">Experiencia y formación</h2>
+<div class="cv"><small>07/2025 — 06/2026</small><div><strong>Instal·lacions Esportives d’Anglès · Sportgest</strong><p data-ca="Recepció, gestió de reserves, control d’accessos i manteniment de la base de dades d’usuaris.">Recepción, gestión de reservas, control de accesos y mantenimiento de la base de datos de usuarios.</p></div></div>
+<div class="cv"><small>01/2025 — 06/2025</small><div><strong>Ajuntament d’Anglès</strong><p data-ca="Durant les pràctiques vaig treballar en el desenvolupament d’un web amb WordPress. Vaig resoldre incidències, configurar xarxes i instal·lar equips i programari.">Durante las prácticas trabajé en el desarrollo de una web con WordPress. Resolví incidencias, configuré redes e instalé equipos y software.</p></div></div>
+<div class="cv"><small data-ca="Formació">Formación</small><div><strong>Institut Rafael Campalans · Anglès</strong><p data-ca="Estudio segon del CFGS de Desenvolupament d’Aplicacions Multiplataforma (DAM) i tinc previst acabar el juny de 2027. Al mateix centre vaig obtenir el títol de tècnic en Sistemes Microinformàtics i Xarxes (SMX).">Curso segundo del CFGS de Desarrollo de Aplicaciones Multiplataforma (DAM) y tengo previsto terminar en junio de 2027. En el mismo centro obtuve el título de técnico en Sistemas Microinformáticos y Redes (SMX).</p><div class="tags">Java · Kotlin · C# · SQL · HTML · CSS · Git · Unity</div><a style="color:var(--blue)" href="https://github.com/lbasso23" data-ca="GitHub acadèmic ↗">GitHub académico ↗</a></div></div>
+<div class="cv"><small data-ca="Idiomes">Idiomas</small><div><strong data-ca="Català i castellà nadius">Catalán y castellano nativos</strong><p data-ca="Anglès de nivell mitjà-alt (autoavaluació).">Inglés de nivel medio-alto (autoevaluación).</p></div></div>
+<div class="cv"><small data-ca="Interessos">Intereses</small><div><p data-ca="Per estar al dia, llegeixo notícies sobre tecnologia i segueixo creadors de contingut i les principals empreses del sector. En el temps lliure m’agrada fer esport, entrenar al gimnàs i anar al cinema.">Para estar al día, leo noticias sobre tecnología y sigo a creadores de contenido y a las principales empresas del sector. En mi tiempo libre disfruto haciendo deporte, entrenando en el gimnasio y viendo películas.</p></div></div><div class="cv"><small data-ca="Disponibilitat">Disponibilidad</small><div><strong data-ca="Presencial, híbrida o en remot">Presencial, híbrida o en remoto</strong><p data-ca="Tinc carnet de conduir, cotxe propi i plena disponibilitat per desplaçar-me.">Tengo carnet de conducir, coche propio y plena disponibilidad para desplazarme.</p></div></div>
+</section>
+<section id="contact"><h2 data-ca="Parlem?">¿Hablamos?</h2><a href="mailto:bassolluc11@gmail.com">bassolluc11@gmail.com ↗</a></section>
+<footer>Lluc Bassó Llach · Anglès, Girona<a href="#top" data-ca="Torna a dalt ↑">Volver arriba ↑</a></footer>
+</main>
+<script>
+const button=document.querySelector('#lang');
+const items=document.querySelectorAll('[data-ca]');
+items.forEach(el=>el.dataset.es=el.textContent);
+function changeLanguage(code){
+ document.documentElement.lang=code;
+ items.forEach(el=>el.textContent=el.dataset[code]);
+ button.textContent=code==='ca'?'ES':'CA';
+ button.setAttribute('aria-label',code==='ca'?'Castellano':'Català');
+}
+button.onclick=()=>changeLanguage(button.textContent.toLowerCase());
+if(navigator.language.startsWith('ca'))changeLanguage('ca');
+</script>
+<script>{
+const {sin,cos,PI,pow,abs,sqrt}=Math,T=2*PI,V=[],F=[];
+const skin=0xe6ae8f,hair=0x43332e,black=0x19191d,cloth=0x303036,denim=0x616674,silver=0xdedfe1,white=0xf6f4ee;
+function mesh(c,m,n,f){
+ let b=V.length;
+ for(let j=0;j<=n;j++)for(let i=0;i<=m;i++){
+ let u=i*T/m,v=j/n,h=.0001,p=f(u,v),a=f(u+h,v),d=f(u,v+h);
+ for(let k=0;k<3;k++){a[k]-=p[k];d[k]-=p[k]}
+ let x=a[1]*d[2]-a[2]*d[1],y=a[2]*d[0]-a[0]*d[2],z=a[0]*d[1]-a[1]*d[0],l=Math.hypot(x,y,z)||1;
+ let t=V.length;V.push([...p,x/l,y/l,z/l,c>>16,c>>8&255,c&255]);
+ if(i&&j)F.push(t-m-2,t-m-1,t,t-m-2,t,t-1)
+ }}
+function ball(c,x,y,z,w,h,d,r=0,q=0){
+ mesh(c,24,16,(a,t)=>{let b=(t-.5)*PI,X=w*cos(b)*sin(a),Y=h*sin(b),Z=d*cos(b)*cos(a);
+ return [x+X*cos(r)-Y*sin(r),y+(X*sin(r)+Y*cos(r))*cos(q)-Z*sin(q),z+Z*cos(q)+(X*sin(r)+Y*cos(r))*sin(q)]})}
+function form(c,x,z,P,e=1){
+ const s=a=>Math.sign(a)*pow(abs(a),e);
+ mesh(c,40,P.length-1,(a,v)=>{let t=v*(P.length-1),i=Math.min(P.length-2,Math.max(0,Math.floor(t))),p=P[i].map((k,j)=>k+(P[i+1][j]-k)*(t-i));
+ return [x+s(sin(a))*p[1]+(p[3]||0),p[0],z+s(cos(a))*p[2]+(p[4]||0)]})}
+function cord(c,r,f,n=24){mesh(c,10,n,(a,t)=>{let [x,y,z]=f(t),[X,Y,Z]=f(t+.001);X-=x;Y-=y;Z-=z;let l=Math.hypot(X,Y,Z)||1;X/=l;Y/=l;Z/=l;let g=Math.hypot(X,Y)||1,A=-Y/g,B=X/g;
+return [x+r*(A*cos(a)-Z*B*sin(a)),y+r*(B*cos(a)+Z*A*sin(a)),z+r*g*sin(a)]})}
+function line(c,r,p,q){cord(c,r,t=>p.map((x,i)=>x+t*(q[i]-x)),2)}
+for(let s of [-1,1]){
+ let x=s*.42;
+ form(denim,x,0,[[.32,.29,.28],[.43,.37,.35],[.52,.34,.34],[.61,.37,.35],[.69,.34,.32],[1.48,.382,.378],[1.55,.37,.31]],.84);
+ form(white,x,.145,[[.02,0,0],[.025,.39,.61],[.06,.412,.63],[.18,.41,.628],[.205,.39,.61]],.72);
+ form(0xbdbdbf,x,.145,[[.18,.402,.62],[.25,.389,.59],[.29,.37,.57],[.36,.346,.43,0,-.12],[.45,.306,.32,0,-.21],[.46,0,0,0,-.21]],.75);
+ ball(white,x,.249,.51,.345,.094,.24);
+ for(let j=0;j<3;j++)line(white,.024,[x-.17,.377+.026*j,.39-.079*j],[x+.17,.377+.026*j,.39-.079*j]);
+ ball(0x444854,x+s*.354,.92,.01,.055,.221,.231);
+ ball(0x777a84,x+s*.367,1.05,.01,.05,.077,.236)
+}
+form(cloth,0,0,[[1.47,0,0],[1.48,.741,.448],[1.62,.759,.47],[1.74,.81,.516],[1.96,.79,.51],[2.67,.745,.46],[2.95,.82,.426],[3.07,.69,.38],[3.18,.35,.29],[3.2,0,0]],.87);
+ball(black,0,3,-.425,.81,.47,.357);
+ball(cloth,0,3.06,-.465,.795,.43,.37);
+ball(skin,0,3.26,0,.37,.38,.34);
+for(let s of [-1,1]){
+ ball(cloth,s*.83,2.52,0,.329,.596,.387,s*.29);
+ ball(cloth,s*.94,2.12,.19,.273,.453,.286,-s*.49,-.71);
+ ball(black,s*.778,1.871,.43,.217,.138,.212,-s*.57);
+ ball(skin,s*.677,1.805,.459,.164,.132,.137);
+ ball(0x26262b,s*.386,1.853,.475,.316,.232,.093,-s*.23);
+ ball(cloth,s*.43,3.08,.04,.439,.176,.43,s*.21);
+ line(black,.022,[s*.18,3.1,.443],[s*.23,2.51,.49]);
+ ball(silver,s*.23,2.52,.49,.024,.048,.025);
+}
+line(black,.021,[0,1.51,.464],[0,1.8,.535]);line(black,.021,[0,1.8,.535],[0,3.1,.462]);
+ball(silver,0,2.985,.475,.031,.082,.026);
+line(white,.016,[.31,2.7,.458],[.31,2.604,.458]);line(white,.016,[.31,2.604,.458],[.39,2.604,.439]);
+form(skin,0,0,[[3.18,0,0,0,.24],[3.23,.38,.43,0,.225],[3.33,.61,.62,0,.15],[3.57,.839,.783,0,.08],[3.91,.956,.88,0,.019],[4.39,.988,.931,0,0],[4.81,.93,.91,0,0],[5.16,.711,.705,0,0],[5.43,.05,.06,0,0]],.94);
+for(let s of [-1,1]){
+ ball(skin,s*.971,3.981,0,.172,.252,.161);
+ ball(0xc48470,s*1.019,3.99,.117,.081,.14,.043);
+ ball(silver,s*1.044,3.809,.124,.062,.062,.061);
+ ball(white,s*1.056,3.83,.166,.029,.029,.029);
+ let x=s*.409;
+ ball(0x262120,x,4.059,.849,.107,.158,.061);
+ ball(0x58615a,x,4.041,.876,.082,.116,.043);
+ ball(0x141318,x,4.065,.90,.066,.094,.028);
+ ball(white,x-.028,4.119,.93,.027,.029,.015);
+ cord(hair,.04,t=>[s*(.192+.423*t),4.381+.066*sin(t*PI),.924-.192*t]);
+ cord(black,.032,t=>[x+.355*cos(T*t),4.07+.322*sin(T*t),1.006-.051*s*cos(T*t)],44);
+ line(black,.032,[s*.754,4.155,.958],[s*1.007,4.17,.012]);
+ ball(silver,s*.757,4.158,.973,.024,.017,.024)
+}
+cord(black,.03,t=>[.15*(t-.5),4.12+.043*sin(PI*t),1.055]);
+ball(0xe4a383,0,3.916,.892,.117,.091,.102);
+cord(0x713e37,.017,t=>[(t-.5)*.352,3.614+.036*(2*t-1)**2+.013*t,.877-.022*(2*t-1)**2]);
+ball(0x513f36,0,4.61,-.17,1.016,.944,.943);
+ball(hair,0,4.954,.066,1.075,.726,1.047);
+for(let j=0;j<4;j++)for(let i=0;i<16;i++){
+ let a=T*(i+.33*j)/16,R=[.894,.936,.773,.43][j],X=R*sin(a),Z=R*cos(a),Y=4.83+j*.212+.061*sin(i*19+j),H=(j==0?.364:.325)+.088*sin(i*13.9+j),r=.176+.037*sin(i*7.7);
+ mesh([0x483730,0x382a26,0x513f36,0x40302a][(j+i)%4],16,14,(b,t)=>{
+ let w=r*sqrt(Math.max(0,1-(2*t-1)**2))*(.52+t),f=.145*(1-t)**3+.16*t+.13*sin(i*4+j)*t;
+ return [X+w*sin(b)+f*sin(a)+(.32*sin(i*2+j)+.155)*(.58-t),Y+H*(2*t-1),Z+w*cos(b)+f*cos(a)+.11*sin(t*PI)]
+ })
+}
+
+const P=new Float32Array(V.length*4);
+function render(angle,W,H,out,Z){
+ Z.fill(-999);out.fill(0);
+ let S=H/6.34,c=cos(angle),s=sin(angle);
+ for(let i=0;i<V.length;i++){
+ let v=V[i],k=4*i,z=v[2]*c-v[0]*s,x=v[3]*c+v[5]*s,n=v[5]*c-v[3]*s;
+ P[k]=W*.5+S*(v[0]*c+v[2]*s);P[k+1]=H*.493+S*((2.902-v[1])*.995+.1*z);P[k+2]=.995*z+.1*v[1];
+ P[k+3]=.68+.19*v[4]+.34*Math.max(0,.61*n+.67*v[4]-.42*x)+.28*Math.max(0,.83*x+.45*v[4]-.35*n)**3;
+ }
+ for(let i=0;i<F.length;i+=3){
+ let a=4*F[i],b=4*F[i+1],d=4*F[i+2],x=P[a],y=P[a+1],u=P[b]-x,v=P[b+1]-y,m=P[d]-x,n=P[d+1]-y,D=u*n-v*m;
+ if(D>=-.00001)continue;
+ let x1=Math.max(0,Math.ceil(x+Math.min(0,u,m))),x2=Math.min(W-1,x+Math.max(0,u,m)),y2=Math.min(H-1,y+Math.max(0,v,n)),C=V[F[i]];
+ for(let j=Math.max(0,Math.ceil(y+Math.min(0,v,n)));j<=y2;j++)for(let l=x1;l<=x2;l++){
+ let B=((l-x)*n-(j-y)*m)/D,E=((j-y)*u-(l-x)*v)/D,A=1-B-E;
+ if(A<-.00001||B<-.00001||E<-.00001)continue;
+ let z=A*P[a+2]+B*P[b+2]+E*P[d+2],k=j*W+l;
+ if(z<=Z[k])continue;Z[k]=z;
+ let f=A*P[a+3]+B*P[b+3]+E*P[d+3];k*=4;out[k]=C[6]*f;out[k+1]=C[7]*f;out[k+2]=C[8]*f;out[k+3]=255
+ }}
+}
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),toggle=document.querySelector('#turn'),W=canvas.width,H=canvas.height,frame=ctx.createImageData(W,H),depth=new Float32Array(W*H);
+let angle=-.32,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches,drag=null,last=0,dirty=true,visible=true;
+function sync(){toggle.textContent=auto?'Ⅱ':'▶';toggle.setAttribute('aria-label',auto?'Pausa':'Play')}
+sync();
+toggle.onclick=()=>{auto=!auto;sync()};
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=e.clientX};
+canvas.onpointermove=e=>{if(drag!==null){angle+=(e.clientX-drag)*5/canvas.clientWidth;drag=e.clientX;dirty=true}};
+canvas.onlostpointercapture=()=>{drag=null};
+canvas.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();angle+=e.key==='ArrowLeft'?-.21:.21;auto=false;sync();dirty=true}};
+new IntersectionObserver(es=>{visible=es[0].isIntersecting}).observe(canvas);
+function animate(ms){
+ requestAnimationFrame(animate);
+ if(!visible){last=ms;return}
+ if(!dirty&&ms-last<32)return;
+ if(auto&&drag===null){angle+=.00039*Math.min(66,ms-last);dirty=true}
+ last=ms;
+ if(dirty){render(angle,W,H,frame.data,depth);ctx.putImageData(frame,0,0);dirty=false}
+}
+requestAnimationFrame(animate);
+
+}</script></body></html>
+
+
+
+
+
