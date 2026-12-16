@@ -110,6 +110,9 @@ article:hover .terminal{transform:rotate(0deg)}
 article svg{animation:drift linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
 }
 }
+.cv>div,header>div,article>div{min-width:0;overflow-wrap:anywhere}
+.cv .tags{display:flex;flex-wrap:wrap;gap:4px 11px}
+@media(max-width:760px){.cv,header{grid-template-columns:minmax(0,1fr)}}
 </style>
 <body id="top"><script>
 const root=document.documentElement,dark=matchMedia('(prefers-color-scheme: dark)'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
